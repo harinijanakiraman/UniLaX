@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 340px;
+    background: #10101b;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    padding: 22px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, #8b5cf6, #4f46e5);
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 10px;
+    color: #a1a1aa;
+    margin-top: 4px;
+}
+
+.status-card {
+    background: #1d1d2b;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    color: #c4b5fd;
+    margin-bottom: 22px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 9px;
+    color: #d4d4d8;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 9px;
+    background: #222234;
+    color: white;
+    border: 1px solid #39394e;
+    outline: none;
+    margin-bottom: 18px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border-radius: 9px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.primary {
+    background: #7c3aed;
+    color: white;
+}
+
+.primary:hover {
+    background: #6d28d9;
+}
+
+.selected {
+    background: #3730a3;
+    color: white;
+}
+
+.selected:hover {
+    background: #4338ca;
+}
+
+.secondary {
+    background: #27273a;
+    color: #ddd6fe;
+}
+
+#message {
+    text-align: center;
+    font-size: 11px;
+    color: #a1a1aa;
+    padding: 12px 0;
+    min-height: 35px;
+}
+
+footer {
+    text-align: center;
+    font-size: 10px;
+    color: #71717a;
+    margin-top: 12px;
+}
