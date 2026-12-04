@@ -98,4 +98,32 @@ POST /translate
 
 The request contains:
 
+```json
+{
+  "texts": ["Text to translate"],
+  "targetLanguage": "Tamil"
+}
 ```
+
+The backend returns translated text to the extension.
+
+## 🔮 Future Enhancements
+
+- Support for additional languages.
+- Improved dynamic webpage translation.
+- Translation history.
+- Improved translation accuracy and context preservation.
+- Public Chrome Web Store distribution.
+- Additional browser compatibility.
+
+## 🤝 Contributions
+
+Contributions, suggestions and feedback are welcome.
+
+## 📄 License
+
+A license will be added before public distribution.
+
+---
+
+**UniLaX – Making the web understandable in every language.**
